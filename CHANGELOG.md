@@ -7,6 +7,10 @@ The format of this change log follows the advice given at [Keep a CHANGELOG](htt
 
 ## [Unreleased]
 
+### Added
+
+- Added ParaTest to run PHPUnit tests in parallel
+
 ## [1.1.0] - 2026-11.17
 
 ### Changed
