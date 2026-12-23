@@ -7,6 +7,10 @@ The format of this change log follows the advice given at [Keep a CHANGELOG](htt
 
 ## [Unreleased]
 
+### Fixed
+
+- Restricted the `brianium/paratest` requirement to `~7.8.0`, as ParaTest 7.9 and later require PHPUnit 12 and cannot be installed with the PHPUnit 11 used by this branch
+
 ## [1.1.1] - 2026-12-23
 
 ### Added
